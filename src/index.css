@@ -1,0 +1,67 @@
+/* ───────────────────────────────────────────────────────────
+   Stili globali — font e reset di base
+   ─────────────────────────────────────────────────────────── */
+
+:root {
+    /* ── Tipografia ── */
+    --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+    --font-heading: 'Poppins', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+    /* ── Colore primario e varianti d'interazione ── */
+    --color-primary: #3a86ff;          /* base: bottoni, link, focus */
+    --color-primary-hover: #2f6fe0;    /* :hover (più scuro) */
+    --color-primary-active: #2659c4;   /* :active (pressione) */
+    --color-primary-soft: rgba(58, 134, 255, 0.15); /* anello di focus, sfondi tenui */
+    --color-on-primary: #ffffff;       /* testo sopra il colore primario */
+
+    /* ── Testo e superfici ── */
+    --color-text: #1a1a1a;
+    --color-text-muted: #667085;
+    --color-border: #d0d5dd;
+    --color-surface: #ffffff;          /* sfondo della card */
+    --color-bg-auth: #1b263b;          /* sfondo pagine di autenticazione (login/signup) */
+
+    /* ── Forma ── */
+    --radius: 8px;
+
+    /* ── Layout ── */
+    --container-width: 1280px;         /* larghezza max del contenuto boxato */
+    --container-padding: 24px;         /* respiro laterale su schermi stretti */
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+}
+
+a {
+    color: var(--color-primary);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+a:hover {
+    color: var(--color-primary-hover);
+    text-decoration: underline;
+}
+
+p {
+    font-family: var(--font-body);
+}

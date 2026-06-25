@@ -1,0 +1,8 @@
+<svg width="96" height="96" viewBox="0 0 96 96" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="GameStore">
+  <rect width="96" height="96" rx="22" fill="#1b263b"/>
+  <rect x="16" y="34" width="64" height="30" rx="15" fill="#3a86ff"/>
+  <rect x="27.5" y="41" width="7" height="16" rx="1.5" fill="#1b263b"/>
+  <rect x="23" y="45.5" width="16" height="7" rx="1.5" fill="#1b263b"/>
+  <circle cx="61" cy="45" r="4.5" fill="#1b263b"/>
+  <circle cx="69" cy="53" r="4.5" fill="#1b263b"/>
+</svg>

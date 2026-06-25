@@ -1,0 +1,74 @@
+.header {
+    height: 64px;
+    background: var(--color-bg-auth);
+}
+
+.inner {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    height: 100%;
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: 0 var(--container-padding);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+}
+
+.logo {
+    width: 32px;
+    height: 32px;
+}
+
+.brandName {
+    font-family: var(--font-heading);
+    font-size: 20px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.nav {
+    display: flex;
+    gap: 8px;
+    margin-left: auto;
+}
+
+.link {
+    padding: 8px 14px;
+    border-radius: var(--radius);
+    color: #aeb8c7;
+    font-weight: 500;
+    text-decoration: none;
+    transition: color 0.15s ease, background-color 0.15s ease;
+}
+
+.link:hover {
+    color: #ffffff;
+    background: rgba(255, 255, 255, 0.06);
+}
+
+.linkActive {
+    color: #ffffff;
+    background: rgba(58, 134, 255, 0.18);
+}
+
+.logout {
+    padding: 8px 16px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: var(--radius);
+    background: transparent;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+}
+
+.logout:hover {
+    background: rgba(255, 255, 255, 0.1);
+}

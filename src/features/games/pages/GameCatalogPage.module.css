@@ -1,0 +1,27 @@
+.page {
+    max-width: var(--container-width);
+    margin: 0 auto;
+    padding: 32px var(--container-padding);
+}
+
+.heading {
+    margin-bottom: 24px;
+}
+
+.title {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--color-text);
+}
+
+.subtitle {
+    margin: 4px 0 0;
+    color: var(--color-text-muted);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+    gap: 20px;
+}

@@ -1,0 +1,12 @@
+// src/App.jsx
+import { RouterProvider } from "react-router";
+import { router } from "./router";
+
+function App() {
+  return <>
+    <main>
+      <RouterProvider router={router} />
+    </main>
+  </>;
+}
+export default App;

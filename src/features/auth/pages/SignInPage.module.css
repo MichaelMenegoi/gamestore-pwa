@@ -1,0 +1,14 @@
+
+
+.page {
+    box-sizing: border-box;
+    min-height: 100vh;
+    min-height: 100dvh;        
+
+    display: flex;
+    justify-content: center;  
+    align-items: center;     
+    padding: 24px;             
+
+    background: var(--color-bg-auth);
+}

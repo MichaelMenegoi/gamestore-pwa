@@ -1,0 +1,19 @@
+/* ───────────────────────────────────────────────────────────
+   SignUpPage — layout e sfondo della pagina
+   Responsabilità: occupare tutta la viewport e centrare la card.
+   La card in sé è stilizzata in SignUpForm.module.css.
+   ─────────────────────────────────────────────────────────── */
+
+.page {
+    box-sizing: border-box;
+    min-height: 100vh;
+    min-height: 100dvh;        /* fallback gestito dal browser: usa dvh se supportato */
+
+    display: flex;
+    justify-content: center;   /* centra in orizzontale */
+    align-items: center;       /* centra in verticale */
+
+    padding: 24px;             /* respiro sui bordi (importante su mobile) */
+
+    background: var(--color-bg-auth);
+}
